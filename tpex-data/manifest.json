@@ -1,10 +1,10 @@
 {
   "schema": "shitou-tpex-official-relay-v1",
   "source": "TPEx Official dailyQuotes",
-  "generatedAt": "2026-12-25T16:46:12Z",
-  "stocksUpdated": 7835,
+  "generatedAt": "2026-12-28T20:12:02Z",
+  "stocksUpdated": 7749,
   "daysRequested": 10,
-  "daysWithData": 9,
-  "stockRows": 39544,
+  "daysWithData": 8,
+  "stockRows": 36259,
   "errors": []
 }
